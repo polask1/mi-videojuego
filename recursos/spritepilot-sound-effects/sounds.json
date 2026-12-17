@@ -1,0 +1,1807 @@
+{
+  "name": "SpritePilot Sound Effects Pack",
+  "license": "CC0-1.0",
+  "source": "https://spritepilot.com/free-game-assets/sound-effects",
+  "sounds": [
+    {
+      "id": "explosion-big",
+      "name": "Big explosion",
+      "group": "explosions",
+      "seconds": 2.98,
+      "loop": false,
+      "files": [
+        "wav/explosions/explosion-big.wav",
+        "ogg/explosions/explosion-big.ogg",
+        "mp3/explosions/explosion-big.mp3"
+      ]
+    },
+    {
+      "id": "explosion-distant",
+      "name": "Distant explosion",
+      "group": "explosions",
+      "seconds": 2.75,
+      "loop": false,
+      "files": [
+        "wav/explosions/explosion-distant.wav",
+        "ogg/explosions/explosion-distant.ogg",
+        "mp3/explosions/explosion-distant.mp3"
+      ]
+    },
+    {
+      "id": "explosion-small",
+      "name": "Small explosion",
+      "group": "explosions",
+      "seconds": 0.8,
+      "loop": false,
+      "files": [
+        "wav/explosions/explosion-small.wav",
+        "ogg/explosions/explosion-small.ogg",
+        "mp3/explosions/explosion-small.mp3"
+      ]
+    },
+    {
+      "id": "debris-crash",
+      "name": "Debris crash",
+      "group": "explosions",
+      "seconds": 1.99,
+      "loop": false,
+      "files": [
+        "wav/explosions/debris-crash.wav",
+        "ogg/explosions/debris-crash.ogg",
+        "mp3/explosions/debris-crash.mp3"
+      ]
+    },
+    {
+      "id": "heavy-thud",
+      "name": "Heavy thud",
+      "group": "explosions",
+      "seconds": 0.6,
+      "loop": false,
+      "files": [
+        "wav/explosions/heavy-thud.wav",
+        "ogg/explosions/heavy-thud.ogg",
+        "mp3/explosions/heavy-thud.mp3"
+      ]
+    },
+    {
+      "id": "metal-impact",
+      "name": "Metal clang",
+      "group": "explosions",
+      "seconds": 0.47,
+      "loop": false,
+      "files": [
+        "wav/explosions/metal-impact.wav",
+        "ogg/explosions/metal-impact.ogg",
+        "mp3/explosions/metal-impact.mp3"
+      ]
+    },
+    {
+      "id": "crate-break",
+      "name": "Crate break",
+      "group": "explosions",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/explosions/crate-break.wav",
+        "ogg/explosions/crate-break.ogg",
+        "mp3/explosions/crate-break.mp3"
+      ]
+    },
+    {
+      "id": "glass-shatter",
+      "name": "Glass shatter",
+      "group": "explosions",
+      "seconds": 1.24,
+      "loop": false,
+      "files": [
+        "wav/explosions/glass-shatter.wav",
+        "ogg/explosions/glass-shatter.ogg",
+        "mp3/explosions/glass-shatter.mp3"
+      ]
+    },
+    {
+      "id": "grenade",
+      "name": "Grenade blast",
+      "group": "explosions",
+      "seconds": 2.5,
+      "loop": false,
+      "files": [
+        "wav/explosions/grenade.wav",
+        "ogg/explosions/grenade.ogg",
+        "mp3/explosions/grenade.mp3"
+      ]
+    },
+    {
+      "id": "cannon",
+      "name": "Cannon shot",
+      "group": "explosions",
+      "seconds": 1.79,
+      "loop": false,
+      "files": [
+        "wav/explosions/cannon.wav",
+        "ogg/explosions/cannon.ogg",
+        "mp3/explosions/cannon.mp3"
+      ]
+    },
+    {
+      "id": "firework",
+      "name": "Firework",
+      "group": "explosions",
+      "seconds": 3.47,
+      "loop": false,
+      "files": [
+        "wav/explosions/firework.wav",
+        "ogg/explosions/firework.ogg",
+        "mp3/explosions/firework.mp3"
+      ]
+    },
+    {
+      "id": "bomb-drop",
+      "name": "Bomb drop",
+      "group": "explosions",
+      "seconds": 3.5,
+      "loop": false,
+      "files": [
+        "wav/explosions/bomb-drop.wav",
+        "ogg/explosions/bomb-drop.ogg",
+        "mp3/explosions/bomb-drop.mp3"
+      ]
+    },
+    {
+      "id": "explosion-underwater",
+      "name": "Underwater blast",
+      "group": "explosions",
+      "seconds": 2.23,
+      "loop": false,
+      "files": [
+        "wav/explosions/explosion-underwater.wav",
+        "ogg/explosions/explosion-underwater.ogg",
+        "mp3/explosions/explosion-underwater.mp3"
+      ]
+    },
+    {
+      "id": "barrel-explode",
+      "name": "Barrel explosion",
+      "group": "explosions",
+      "seconds": 2.5,
+      "loop": false,
+      "files": [
+        "wav/explosions/barrel-explode.wav",
+        "ogg/explosions/barrel-explode.ogg",
+        "mp3/explosions/barrel-explode.mp3"
+      ]
+    },
+    {
+      "id": "rock-smash",
+      "name": "Rock smash",
+      "group": "explosions",
+      "seconds": 1.97,
+      "loop": false,
+      "files": [
+        "wav/explosions/rock-smash.wav",
+        "ogg/explosions/rock-smash.ogg",
+        "mp3/explosions/rock-smash.mp3"
+      ]
+    },
+    {
+      "id": "wall-collapse",
+      "name": "Wall collapse",
+      "group": "explosions",
+      "seconds": 2.77,
+      "loop": false,
+      "files": [
+        "wav/explosions/wall-collapse.wav",
+        "ogg/explosions/wall-collapse.ogg",
+        "mp3/explosions/wall-collapse.mp3"
+      ]
+    },
+    {
+      "id": "punch",
+      "name": "Punch",
+      "group": "combat",
+      "seconds": 0.24,
+      "loop": false,
+      "files": [
+        "wav/combat/punch.wav",
+        "ogg/combat/punch.ogg",
+        "mp3/combat/punch.mp3"
+      ]
+    },
+    {
+      "id": "kick",
+      "name": "Kick",
+      "group": "combat",
+      "seconds": 0.24,
+      "loop": false,
+      "files": [
+        "wav/combat/kick.wav",
+        "ogg/combat/kick.ogg",
+        "mp3/combat/kick.mp3"
+      ]
+    },
+    {
+      "id": "sword-swing",
+      "name": "Sword swing",
+      "group": "combat",
+      "seconds": 0.43,
+      "loop": false,
+      "files": [
+        "wav/combat/sword-swing.wav",
+        "ogg/combat/sword-swing.ogg",
+        "mp3/combat/sword-swing.mp3"
+      ]
+    },
+    {
+      "id": "sword-clash",
+      "name": "Sword clash",
+      "group": "combat",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/combat/sword-clash.wav",
+        "ogg/combat/sword-clash.ogg",
+        "mp3/combat/sword-clash.mp3"
+      ]
+    },
+    {
+      "id": "bow-shot",
+      "name": "Bow shot",
+      "group": "combat",
+      "seconds": 0.45,
+      "loop": false,
+      "files": [
+        "wav/combat/bow-shot.wav",
+        "ogg/combat/bow-shot.ogg",
+        "mp3/combat/bow-shot.mp3"
+      ]
+    },
+    {
+      "id": "arrow-hit",
+      "name": "Arrow hit",
+      "group": "combat",
+      "seconds": 0.15,
+      "loop": false,
+      "files": [
+        "wav/combat/arrow-hit.wav",
+        "ogg/combat/arrow-hit.ogg",
+        "mp3/combat/arrow-hit.mp3"
+      ]
+    },
+    {
+      "id": "shield-block",
+      "name": "Shield block",
+      "group": "combat",
+      "seconds": 0.2,
+      "loop": false,
+      "files": [
+        "wav/combat/shield-block.wav",
+        "ogg/combat/shield-block.ogg",
+        "mp3/combat/shield-block.mp3"
+      ]
+    },
+    {
+      "id": "body-fall",
+      "name": "Body fall",
+      "group": "combat",
+      "seconds": 0.79,
+      "loop": false,
+      "files": [
+        "wav/combat/body-fall.wav",
+        "ogg/combat/body-fall.ogg",
+        "mp3/combat/body-fall.mp3"
+      ]
+    },
+    {
+      "id": "axe-hit",
+      "name": "Axe hit",
+      "group": "combat",
+      "seconds": 0.31,
+      "loop": false,
+      "files": [
+        "wav/combat/axe-hit.wav",
+        "ogg/combat/axe-hit.ogg",
+        "mp3/combat/axe-hit.mp3"
+      ]
+    },
+    {
+      "id": "dagger-stab",
+      "name": "Dagger stab",
+      "group": "combat",
+      "seconds": 0.15,
+      "loop": false,
+      "files": [
+        "wav/combat/dagger-stab.wav",
+        "ogg/combat/dagger-stab.ogg",
+        "mp3/combat/dagger-stab.mp3"
+      ]
+    },
+    {
+      "id": "punch-combo",
+      "name": "Punch combo",
+      "group": "combat",
+      "seconds": 1.36,
+      "loop": false,
+      "files": [
+        "wav/combat/punch-combo.wav",
+        "ogg/combat/punch-combo.ogg",
+        "mp3/combat/punch-combo.mp3"
+      ]
+    },
+    {
+      "id": "armor-hit",
+      "name": "Armor hit",
+      "group": "combat",
+      "seconds": 0.54,
+      "loop": false,
+      "files": [
+        "wav/combat/armor-hit.wav",
+        "ogg/combat/armor-hit.ogg",
+        "mp3/combat/armor-hit.mp3"
+      ]
+    },
+    {
+      "id": "parry",
+      "name": "Parry",
+      "group": "combat",
+      "seconds": 0.84,
+      "loop": false,
+      "files": [
+        "wav/combat/parry.wav",
+        "ogg/combat/parry.ogg",
+        "mp3/combat/parry.mp3"
+      ]
+    },
+    {
+      "id": "sword-draw",
+      "name": "Sword draw",
+      "group": "combat",
+      "seconds": 0.57,
+      "loop": false,
+      "files": [
+        "wav/combat/sword-draw.wav",
+        "ogg/combat/sword-draw.ogg",
+        "mp3/combat/sword-draw.mp3"
+      ]
+    },
+    {
+      "id": "hammer-smash",
+      "name": "Hammer smash",
+      "group": "combat",
+      "seconds": 1.45,
+      "loop": false,
+      "files": [
+        "wav/combat/hammer-smash.wav",
+        "ogg/combat/hammer-smash.ogg",
+        "mp3/combat/hammer-smash.mp3"
+      ]
+    },
+    {
+      "id": "whip-crack",
+      "name": "Whip crack",
+      "group": "combat",
+      "seconds": 0.04,
+      "loop": false,
+      "files": [
+        "wav/combat/whip-crack.wav",
+        "ogg/combat/whip-crack.ogg",
+        "mp3/combat/whip-crack.mp3"
+      ]
+    },
+    {
+      "id": "laser-shot",
+      "name": "Laser shot",
+      "group": "scifi",
+      "seconds": 0.69,
+      "loop": false,
+      "files": [
+        "wav/scifi/laser-shot.wav",
+        "ogg/scifi/laser-shot.ogg",
+        "mp3/scifi/laser-shot.mp3"
+      ]
+    },
+    {
+      "id": "laser-heavy",
+      "name": "Heavy laser",
+      "group": "scifi",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/scifi/laser-heavy.wav",
+        "ogg/scifi/laser-heavy.ogg",
+        "mp3/scifi/laser-heavy.mp3"
+      ]
+    },
+    {
+      "id": "energy-charge",
+      "name": "Energy charge",
+      "group": "scifi",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/scifi/energy-charge.wav",
+        "ogg/scifi/energy-charge.ogg",
+        "mp3/scifi/energy-charge.mp3"
+      ]
+    },
+    {
+      "id": "shield-hit",
+      "name": "Shield hit",
+      "group": "scifi",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/scifi/shield-hit.wav",
+        "ogg/scifi/shield-hit.ogg",
+        "mp3/scifi/shield-hit.mp3"
+      ]
+    },
+    {
+      "id": "robot-servo",
+      "name": "Robot servo",
+      "group": "scifi",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/scifi/robot-servo.wav",
+        "ogg/scifi/robot-servo.ogg",
+        "mp3/scifi/robot-servo.mp3"
+      ]
+    },
+    {
+      "id": "ray-gun",
+      "name": "Ray gun",
+      "group": "scifi",
+      "seconds": 0.86,
+      "loop": false,
+      "files": [
+        "wav/scifi/ray-gun.wav",
+        "ogg/scifi/ray-gun.ogg",
+        "mp3/scifi/ray-gun.mp3"
+      ]
+    },
+    {
+      "id": "reload",
+      "name": "Reload",
+      "group": "scifi",
+      "seconds": 0.25,
+      "loop": false,
+      "files": [
+        "wav/scifi/reload.wav",
+        "ogg/scifi/reload.ogg",
+        "mp3/scifi/reload.mp3"
+      ]
+    },
+    {
+      "id": "force-field",
+      "name": "Force field",
+      "group": "scifi",
+      "seconds": 4.28,
+      "loop": true,
+      "files": [
+        "wav/scifi/force-field.wav",
+        "ogg/scifi/force-field.ogg",
+        "mp3/scifi/force-field.mp3"
+      ]
+    },
+    {
+      "id": "plasma-shot",
+      "name": "Plasma shot",
+      "group": "scifi",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/scifi/plasma-shot.wav",
+        "ogg/scifi/plasma-shot.ogg",
+        "mp3/scifi/plasma-shot.mp3"
+      ]
+    },
+    {
+      "id": "shield-up",
+      "name": "Shield on",
+      "group": "scifi",
+      "seconds": 1.48,
+      "loop": false,
+      "files": [
+        "wav/scifi/shield-up.wav",
+        "ogg/scifi/shield-up.ogg",
+        "mp3/scifi/shield-up.mp3"
+      ]
+    },
+    {
+      "id": "shield-down",
+      "name": "Shield off",
+      "group": "scifi",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/scifi/shield-down.wav",
+        "ogg/scifi/shield-down.ogg",
+        "mp3/scifi/shield-down.mp3"
+      ]
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "group": "scifi",
+      "seconds": 2.46,
+      "loop": false,
+      "files": [
+        "wav/scifi/warp.wav",
+        "ogg/scifi/warp.ogg",
+        "mp3/scifi/warp.mp3"
+      ]
+    },
+    {
+      "id": "scanner",
+      "name": "Scanner beep",
+      "group": "scifi",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/scifi/scanner.wav",
+        "ogg/scifi/scanner.ogg",
+        "mp3/scifi/scanner.mp3"
+      ]
+    },
+    {
+      "id": "door-sliding",
+      "name": "Sliding door",
+      "group": "scifi",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/scifi/door-sliding.wav",
+        "ogg/scifi/door-sliding.ogg",
+        "mp3/scifi/door-sliding.mp3"
+      ]
+    },
+    {
+      "id": "drone-hover",
+      "name": "Drone hover",
+      "group": "scifi",
+      "seconds": 4,
+      "loop": false,
+      "files": [
+        "wav/scifi/drone-hover.wav",
+        "ogg/scifi/drone-hover.ogg",
+        "mp3/scifi/drone-hover.mp3"
+      ]
+    },
+    {
+      "id": "power-down",
+      "name": "Power down",
+      "group": "scifi",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/scifi/power-down.wav",
+        "ogg/scifi/power-down.ogg",
+        "mp3/scifi/power-down.mp3"
+      ]
+    },
+    {
+      "id": "coin-bell",
+      "name": "Coin bell",
+      "group": "pickups",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/pickups/coin-bell.wav",
+        "ogg/pickups/coin-bell.ogg",
+        "mp3/pickups/coin-bell.mp3"
+      ]
+    },
+    {
+      "id": "coin-glockenspiel",
+      "name": "Coin glockenspiel",
+      "group": "pickups",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/pickups/coin-glockenspiel.wav",
+        "ogg/pickups/coin-glockenspiel.ogg",
+        "mp3/pickups/coin-glockenspiel.mp3"
+      ]
+    },
+    {
+      "id": "coin-drop",
+      "name": "Coin drop",
+      "group": "pickups",
+      "seconds": 0.85,
+      "loop": false,
+      "files": [
+        "wav/pickups/coin-drop.wav",
+        "ogg/pickups/coin-drop.ogg",
+        "mp3/pickups/coin-drop.mp3"
+      ]
+    },
+    {
+      "id": "gem",
+      "name": "Gem",
+      "group": "pickups",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/pickups/gem.wav",
+        "ogg/pickups/gem.ogg",
+        "mp3/pickups/gem.mp3"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Health",
+      "group": "pickups",
+      "seconds": 1.46,
+      "loop": false,
+      "files": [
+        "wav/pickups/health.wav",
+        "ogg/pickups/health.ogg",
+        "mp3/pickups/health.mp3"
+      ]
+    },
+    {
+      "id": "key",
+      "name": "Key",
+      "group": "pickups",
+      "seconds": 0.95,
+      "loop": false,
+      "files": [
+        "wav/pickups/key.wav",
+        "ogg/pickups/key.ogg",
+        "mp3/pickups/key.mp3"
+      ]
+    },
+    {
+      "id": "power-up",
+      "name": "Power up",
+      "group": "pickups",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/pickups/power-up.wav",
+        "ogg/pickups/power-up.ogg",
+        "mp3/pickups/power-up.mp3"
+      ]
+    },
+    {
+      "id": "chest-open",
+      "name": "Chest open",
+      "group": "pickups",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/pickups/chest-open.wav",
+        "ogg/pickups/chest-open.ogg",
+        "mp3/pickups/chest-open.mp3"
+      ]
+    },
+    {
+      "id": "ring",
+      "name": "Ring pickup",
+      "group": "pickups",
+      "seconds": 0.4,
+      "loop": false,
+      "files": [
+        "wav/pickups/ring.wav",
+        "ogg/pickups/ring.ogg",
+        "mp3/pickups/ring.mp3"
+      ]
+    },
+    {
+      "id": "coin-bag",
+      "name": "Bag of coins",
+      "group": "pickups",
+      "seconds": 1.03,
+      "loop": false,
+      "files": [
+        "wav/pickups/coin-bag.wav",
+        "ogg/pickups/coin-bag.ogg",
+        "mp3/pickups/coin-bag.mp3"
+      ]
+    },
+    {
+      "id": "extra-life",
+      "name": "Extra life",
+      "group": "pickups",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/pickups/extra-life.wav",
+        "ogg/pickups/extra-life.ogg",
+        "mp3/pickups/extra-life.mp3"
+      ]
+    },
+    {
+      "id": "ammo",
+      "name": "Ammo pickup",
+      "group": "pickups",
+      "seconds": 0.91,
+      "loop": false,
+      "files": [
+        "wav/pickups/ammo.wav",
+        "ogg/pickups/ammo.ogg",
+        "mp3/pickups/ammo.mp3"
+      ]
+    },
+    {
+      "id": "bonus",
+      "name": "Bonus",
+      "group": "pickups",
+      "seconds": 0.5,
+      "loop": false,
+      "files": [
+        "wav/pickups/bonus.wav",
+        "ogg/pickups/bonus.ogg",
+        "mp3/pickups/bonus.mp3"
+      ]
+    },
+    {
+      "id": "item-equip",
+      "name": "Equip item",
+      "group": "pickups",
+      "seconds": 0.82,
+      "loop": false,
+      "files": [
+        "wav/pickups/item-equip.wav",
+        "ogg/pickups/item-equip.ogg",
+        "mp3/pickups/item-equip.mp3"
+      ]
+    },
+    {
+      "id": "scroll",
+      "name": "Scroll pickup",
+      "group": "pickups",
+      "seconds": 1.22,
+      "loop": false,
+      "files": [
+        "wav/pickups/scroll.wav",
+        "ogg/pickups/scroll.ogg",
+        "mp3/pickups/scroll.mp3"
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food pickup",
+      "group": "pickups",
+      "seconds": 0.85,
+      "loop": false,
+      "files": [
+        "wav/pickups/food.wav",
+        "ogg/pickups/food.ogg",
+        "mp3/pickups/food.mp3"
+      ]
+    },
+    {
+      "id": "jump",
+      "name": "Jump",
+      "group": "movement",
+      "seconds": 0.8,
+      "loop": false,
+      "files": [
+        "wav/movement/jump.wav",
+        "ogg/movement/jump.ogg",
+        "mp3/movement/jump.mp3"
+      ]
+    },
+    {
+      "id": "land",
+      "name": "Land",
+      "group": "movement",
+      "seconds": 0.65,
+      "loop": false,
+      "files": [
+        "wav/movement/land.wav",
+        "ogg/movement/land.ogg",
+        "mp3/movement/land.mp3"
+      ]
+    },
+    {
+      "id": "steps-grass",
+      "name": "Footsteps on grass",
+      "group": "movement",
+      "seconds": 3,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-grass.wav",
+        "ogg/movement/steps-grass.ogg",
+        "mp3/movement/steps-grass.mp3"
+      ]
+    },
+    {
+      "id": "steps-stone",
+      "name": "Footsteps on stone",
+      "group": "movement",
+      "seconds": 2.93,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-stone.wav",
+        "ogg/movement/steps-stone.ogg",
+        "mp3/movement/steps-stone.mp3"
+      ]
+    },
+    {
+      "id": "steps-wood",
+      "name": "Footsteps on wood",
+      "group": "movement",
+      "seconds": 2.96,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-wood.wav",
+        "ogg/movement/steps-wood.ogg",
+        "mp3/movement/steps-wood.mp3"
+      ]
+    },
+    {
+      "id": "dash",
+      "name": "Dash",
+      "group": "movement",
+      "seconds": 0.9,
+      "loop": false,
+      "files": [
+        "wav/movement/dash.wav",
+        "ogg/movement/dash.ogg",
+        "mp3/movement/dash.mp3"
+      ]
+    },
+    {
+      "id": "ladder",
+      "name": "Ladder climb",
+      "group": "movement",
+      "seconds": 2.83,
+      "loop": false,
+      "files": [
+        "wav/movement/ladder.wav",
+        "ogg/movement/ladder.ogg",
+        "mp3/movement/ladder.mp3"
+      ]
+    },
+    {
+      "id": "splash",
+      "name": "Splash",
+      "group": "movement",
+      "seconds": 1.92,
+      "loop": false,
+      "files": [
+        "wav/movement/splash.wav",
+        "ogg/movement/splash.ogg",
+        "mp3/movement/splash.mp3"
+      ]
+    },
+    {
+      "id": "steps-metal",
+      "name": "Steps on metal",
+      "group": "movement",
+      "seconds": 3,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-metal.wav",
+        "ogg/movement/steps-metal.ogg",
+        "mp3/movement/steps-metal.mp3"
+      ]
+    },
+    {
+      "id": "steps-sand",
+      "name": "Steps on sand",
+      "group": "movement",
+      "seconds": 3,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-sand.wav",
+        "ogg/movement/steps-sand.ogg",
+        "mp3/movement/steps-sand.mp3"
+      ]
+    },
+    {
+      "id": "steps-snow",
+      "name": "Steps in snow",
+      "group": "movement",
+      "seconds": 3,
+      "loop": false,
+      "files": [
+        "wav/movement/steps-snow.wav",
+        "ogg/movement/steps-snow.ogg",
+        "mp3/movement/steps-snow.mp3"
+      ]
+    },
+    {
+      "id": "double-jump",
+      "name": "Double jump",
+      "group": "movement",
+      "seconds": 0.25,
+      "loop": false,
+      "files": [
+        "wav/movement/double-jump.wav",
+        "ogg/movement/double-jump.ogg",
+        "mp3/movement/double-jump.mp3"
+      ]
+    },
+    {
+      "id": "slide",
+      "name": "Slide",
+      "group": "movement",
+      "seconds": 1.06,
+      "loop": false,
+      "files": [
+        "wav/movement/slide.wav",
+        "ogg/movement/slide.ogg",
+        "mp3/movement/slide.mp3"
+      ]
+    },
+    {
+      "id": "swim",
+      "name": "Swim",
+      "group": "movement",
+      "seconds": 2.99,
+      "loop": false,
+      "files": [
+        "wav/movement/swim.wav",
+        "ogg/movement/swim.ogg",
+        "mp3/movement/swim.mp3"
+      ]
+    },
+    {
+      "id": "click",
+      "name": "Button click",
+      "group": "interface",
+      "seconds": 0.15,
+      "loop": false,
+      "files": [
+        "wav/interface/click.wav",
+        "ogg/interface/click.ogg",
+        "mp3/interface/click.mp3"
+      ]
+    },
+    {
+      "id": "tap",
+      "name": "Tap",
+      "group": "interface",
+      "seconds": 0.5,
+      "loop": false,
+      "files": [
+        "wav/interface/tap.wav",
+        "ogg/interface/tap.ogg",
+        "mp3/interface/tap.mp3"
+      ]
+    },
+    {
+      "id": "toggle",
+      "name": "Toggle",
+      "group": "interface",
+      "seconds": 0.1,
+      "loop": false,
+      "files": [
+        "wav/interface/toggle.wav",
+        "ogg/interface/toggle.ogg",
+        "mp3/interface/toggle.mp3"
+      ]
+    },
+    {
+      "id": "menu-open",
+      "name": "Menu open",
+      "group": "interface",
+      "seconds": 0.46,
+      "loop": false,
+      "files": [
+        "wav/interface/menu-open.wav",
+        "ogg/interface/menu-open.ogg",
+        "mp3/interface/menu-open.mp3"
+      ]
+    },
+    {
+      "id": "menu-close",
+      "name": "Menu close",
+      "group": "interface",
+      "seconds": 0.47,
+      "loop": false,
+      "files": [
+        "wav/interface/menu-close.wav",
+        "ogg/interface/menu-close.ogg",
+        "mp3/interface/menu-close.mp3"
+      ]
+    },
+    {
+      "id": "error",
+      "name": "Error",
+      "group": "interface",
+      "seconds": 0.91,
+      "loop": false,
+      "files": [
+        "wav/interface/error.wav",
+        "ogg/interface/error.ogg",
+        "mp3/interface/error.mp3"
+      ]
+    },
+    {
+      "id": "confirm",
+      "name": "Confirm",
+      "group": "interface",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/interface/confirm.wav",
+        "ogg/interface/confirm.ogg",
+        "mp3/interface/confirm.mp3"
+      ]
+    },
+    {
+      "id": "notification",
+      "name": "Notification",
+      "group": "interface",
+      "seconds": 0.96,
+      "loop": false,
+      "files": [
+        "wav/interface/notification.wav",
+        "ogg/interface/notification.ogg",
+        "mp3/interface/notification.mp3"
+      ]
+    },
+    {
+      "id": "purchase",
+      "name": "Purchase",
+      "group": "interface",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/interface/purchase.wav",
+        "ogg/interface/purchase.ogg",
+        "mp3/interface/purchase.mp3"
+      ]
+    },
+    {
+      "id": "level-up",
+      "name": "Level up",
+      "group": "interface",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/interface/level-up.wav",
+        "ogg/interface/level-up.ogg",
+        "mp3/interface/level-up.mp3"
+      ]
+    },
+    {
+      "id": "unlock",
+      "name": "Unlock",
+      "group": "interface",
+      "seconds": 0.83,
+      "loop": false,
+      "files": [
+        "wav/interface/unlock.wav",
+        "ogg/interface/unlock.ogg",
+        "mp3/interface/unlock.mp3"
+      ]
+    },
+    {
+      "id": "typing",
+      "name": "Typing",
+      "group": "interface",
+      "seconds": 2.97,
+      "loop": false,
+      "files": [
+        "wav/interface/typing.wav",
+        "ogg/interface/typing.ogg",
+        "mp3/interface/typing.mp3"
+      ]
+    },
+    {
+      "id": "slider-tick",
+      "name": "Slider tick",
+      "group": "interface",
+      "seconds": 0.85,
+      "loop": false,
+      "files": [
+        "wav/interface/slider-tick.wav",
+        "ogg/interface/slider-tick.ogg",
+        "mp3/interface/slider-tick.mp3"
+      ]
+    },
+    {
+      "id": "popup",
+      "name": "Popup",
+      "group": "interface",
+      "seconds": 0.25,
+      "loop": false,
+      "files": [
+        "wav/interface/popup.wav",
+        "ogg/interface/popup.ogg",
+        "mp3/interface/popup.mp3"
+      ]
+    },
+    {
+      "id": "page-turn",
+      "name": "Page turn",
+      "group": "interface",
+      "seconds": 0.84,
+      "loop": false,
+      "files": [
+        "wav/interface/page-turn.wav",
+        "ogg/interface/page-turn.ogg",
+        "mp3/interface/page-turn.mp3"
+      ]
+    },
+    {
+      "id": "message",
+      "name": "Message",
+      "group": "interface",
+      "seconds": 0.97,
+      "loop": false,
+      "files": [
+        "wav/interface/message.wav",
+        "ogg/interface/message.ogg",
+        "mp3/interface/message.mp3"
+      ]
+    },
+    {
+      "id": "warning",
+      "name": "Warning",
+      "group": "interface",
+      "seconds": 1,
+      "loop": false,
+      "files": [
+        "wav/interface/warning.wav",
+        "ogg/interface/warning.ogg",
+        "mp3/interface/warning.mp3"
+      ]
+    },
+    {
+      "id": "select",
+      "name": "Select",
+      "group": "interface",
+      "seconds": 0.11,
+      "loop": false,
+      "files": [
+        "wav/interface/select.wav",
+        "ogg/interface/select.ogg",
+        "mp3/interface/select.mp3"
+      ]
+    },
+    {
+      "id": "game-over",
+      "name": "Game over",
+      "group": "moments",
+      "seconds": 1.76,
+      "loop": false,
+      "files": [
+        "wav/moments/game-over.wav",
+        "ogg/moments/game-over.ogg",
+        "mp3/moments/game-over.mp3"
+      ]
+    },
+    {
+      "id": "level-complete",
+      "name": "Level complete",
+      "group": "moments",
+      "seconds": 2.49,
+      "loop": false,
+      "files": [
+        "wav/moments/level-complete.wav",
+        "ogg/moments/level-complete.ogg",
+        "mp3/moments/level-complete.mp3"
+      ]
+    },
+    {
+      "id": "victory",
+      "name": "Victory",
+      "group": "moments",
+      "seconds": 1.95,
+      "loop": false,
+      "files": [
+        "wav/moments/victory.wav",
+        "ogg/moments/victory.ogg",
+        "mp3/moments/victory.mp3"
+      ]
+    },
+    {
+      "id": "countdown",
+      "name": "Countdown",
+      "group": "moments",
+      "seconds": 3.56,
+      "loop": false,
+      "files": [
+        "wav/moments/countdown.wav",
+        "ogg/moments/countdown.ogg",
+        "mp3/moments/countdown.mp3"
+      ]
+    },
+    {
+      "id": "clock-tick",
+      "name": "Clock tick",
+      "group": "moments",
+      "seconds": 3.11,
+      "loop": false,
+      "files": [
+        "wav/moments/clock-tick.wav",
+        "ogg/moments/clock-tick.ogg",
+        "mp3/moments/clock-tick.mp3"
+      ]
+    },
+    {
+      "id": "alarm",
+      "name": "Alarm",
+      "group": "moments",
+      "seconds": 2.8,
+      "loop": false,
+      "files": [
+        "wav/moments/alarm.wav",
+        "ogg/moments/alarm.ogg",
+        "mp3/moments/alarm.mp3"
+      ]
+    },
+    {
+      "id": "checkpoint",
+      "name": "Checkpoint",
+      "group": "moments",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/moments/checkpoint.wav",
+        "ogg/moments/checkpoint.ogg",
+        "mp3/moments/checkpoint.mp3"
+      ]
+    },
+    {
+      "id": "new-record",
+      "name": "New record",
+      "group": "moments",
+      "seconds": 2.42,
+      "loop": false,
+      "files": [
+        "wav/moments/new-record.wav",
+        "ogg/moments/new-record.ogg",
+        "mp3/moments/new-record.mp3"
+      ]
+    },
+    {
+      "id": "pause",
+      "name": "Pause",
+      "group": "moments",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/moments/pause.wav",
+        "ogg/moments/pause.ogg",
+        "mp3/moments/pause.mp3"
+      ]
+    },
+    {
+      "id": "quest-complete",
+      "name": "Quest complete",
+      "group": "moments",
+      "seconds": 2.8,
+      "loop": false,
+      "files": [
+        "wav/moments/quest-complete.wav",
+        "ogg/moments/quest-complete.ogg",
+        "mp3/moments/quest-complete.mp3"
+      ]
+    },
+    {
+      "id": "time-up",
+      "name": "Time up",
+      "group": "moments",
+      "seconds": 1.02,
+      "loop": false,
+      "files": [
+        "wav/moments/time-up.wav",
+        "ogg/moments/time-up.ogg",
+        "mp3/moments/time-up.mp3"
+      ]
+    },
+    {
+      "id": "crowd-cheer",
+      "name": "Crowd cheer",
+      "group": "moments",
+      "seconds": 3.93,
+      "loop": false,
+      "files": [
+        "wav/moments/crowd-cheer.wav",
+        "ogg/moments/crowd-cheer.ogg",
+        "mp3/moments/crowd-cheer.mp3"
+      ]
+    },
+    {
+      "id": "monster-growl",
+      "name": "Monster growl",
+      "group": "creatures",
+      "seconds": 0.95,
+      "loop": false,
+      "files": [
+        "wav/creatures/monster-growl.wav",
+        "ogg/creatures/monster-growl.ogg",
+        "mp3/creatures/monster-growl.mp3"
+      ]
+    },
+    {
+      "id": "creature-squeak",
+      "name": "Creature squeak",
+      "group": "creatures",
+      "seconds": 0.95,
+      "loop": false,
+      "files": [
+        "wav/creatures/creature-squeak.wav",
+        "ogg/creatures/creature-squeak.ogg",
+        "mp3/creatures/creature-squeak.mp3"
+      ]
+    },
+    {
+      "id": "dragon-roar",
+      "name": "Dragon roar",
+      "group": "creatures",
+      "seconds": 2.81,
+      "loop": false,
+      "files": [
+        "wav/creatures/dragon-roar.wav",
+        "ogg/creatures/dragon-roar.ogg",
+        "mp3/creatures/dragon-roar.mp3"
+      ]
+    },
+    {
+      "id": "zombie-groan",
+      "name": "Zombie groan",
+      "group": "creatures",
+      "seconds": 2.4,
+      "loop": false,
+      "files": [
+        "wav/creatures/zombie-groan.wav",
+        "ogg/creatures/zombie-groan.ogg",
+        "mp3/creatures/zombie-groan.mp3"
+      ]
+    },
+    {
+      "id": "bat-wings",
+      "name": "Bat wings",
+      "group": "creatures",
+      "seconds": 1.97,
+      "loop": false,
+      "files": [
+        "wav/creatures/bat-wings.wav",
+        "ogg/creatures/bat-wings.ogg",
+        "mp3/creatures/bat-wings.mp3"
+      ]
+    },
+    {
+      "id": "insect-buzz",
+      "name": "Insect buzz",
+      "group": "creatures",
+      "seconds": 3,
+      "loop": false,
+      "files": [
+        "wav/creatures/insect-buzz.wav",
+        "ogg/creatures/insect-buzz.ogg",
+        "mp3/creatures/insect-buzz.mp3"
+      ]
+    },
+    {
+      "id": "wolf-howl",
+      "name": "Wolf howl",
+      "group": "creatures",
+      "seconds": 3.96,
+      "loop": false,
+      "files": [
+        "wav/creatures/wolf-howl.wav",
+        "ogg/creatures/wolf-howl.ogg",
+        "mp3/creatures/wolf-howl.mp3"
+      ]
+    },
+    {
+      "id": "slime",
+      "name": "Slime",
+      "group": "creatures",
+      "seconds": 1.43,
+      "loop": false,
+      "files": [
+        "wav/creatures/slime.wav",
+        "ogg/creatures/slime.ogg",
+        "mp3/creatures/slime.mp3"
+      ]
+    },
+    {
+      "id": "spider",
+      "name": "Spider",
+      "group": "creatures",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/creatures/spider.wav",
+        "ogg/creatures/spider.ogg",
+        "mp3/creatures/spider.mp3"
+      ]
+    },
+    {
+      "id": "ghost",
+      "name": "Ghost",
+      "group": "creatures",
+      "seconds": 2.97,
+      "loop": false,
+      "files": [
+        "wav/creatures/ghost.wav",
+        "ogg/creatures/ghost.ogg",
+        "mp3/creatures/ghost.mp3"
+      ]
+    },
+    {
+      "id": "goblin-laugh",
+      "name": "Goblin laugh",
+      "group": "creatures",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/creatures/goblin-laugh.wav",
+        "ogg/creatures/goblin-laugh.ogg",
+        "mp3/creatures/goblin-laugh.mp3"
+      ]
+    },
+    {
+      "id": "bird",
+      "name": "Bird",
+      "group": "creatures",
+      "seconds": 1.2,
+      "loop": false,
+      "files": [
+        "wav/creatures/bird.wav",
+        "ogg/creatures/bird.ogg",
+        "mp3/creatures/bird.mp3"
+      ]
+    },
+    {
+      "id": "frog",
+      "name": "Frog",
+      "group": "creatures",
+      "seconds": 2,
+      "loop": false,
+      "files": [
+        "wav/creatures/frog.wav",
+        "ogg/creatures/frog.ogg",
+        "mp3/creatures/frog.mp3"
+      ]
+    },
+    {
+      "id": "boss-roar",
+      "name": "Boss roar",
+      "group": "creatures",
+      "seconds": 3.5,
+      "loop": false,
+      "files": [
+        "wav/creatures/boss-roar.wav",
+        "ogg/creatures/boss-roar.ogg",
+        "mp3/creatures/boss-roar.mp3"
+      ]
+    },
+    {
+      "id": "spell-cast",
+      "name": "Spell cast",
+      "group": "magic",
+      "seconds": 1.32,
+      "loop": false,
+      "files": [
+        "wav/magic/spell-cast.wav",
+        "ogg/magic/spell-cast.ogg",
+        "mp3/magic/spell-cast.mp3"
+      ]
+    },
+    {
+      "id": "fireball",
+      "name": "Fireball",
+      "group": "magic",
+      "seconds": 1.47,
+      "loop": false,
+      "files": [
+        "wav/magic/fireball.wav",
+        "ogg/magic/fireball.ogg",
+        "mp3/magic/fireball.mp3"
+      ]
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "group": "magic",
+      "seconds": 1.48,
+      "loop": false,
+      "files": [
+        "wav/magic/ice.wav",
+        "ogg/magic/ice.ogg",
+        "mp3/magic/ice.mp3"
+      ]
+    },
+    {
+      "id": "lightning",
+      "name": "Lightning",
+      "group": "magic",
+      "seconds": 2.5,
+      "loop": false,
+      "files": [
+        "wav/magic/lightning.wav",
+        "ogg/magic/lightning.ogg",
+        "mp3/magic/lightning.mp3"
+      ]
+    },
+    {
+      "id": "heal",
+      "name": "Heal",
+      "group": "magic",
+      "seconds": 1.9,
+      "loop": false,
+      "files": [
+        "wav/magic/heal.wav",
+        "ogg/magic/heal.ogg",
+        "mp3/magic/heal.mp3"
+      ]
+    },
+    {
+      "id": "teleport",
+      "name": "Teleport",
+      "group": "magic",
+      "seconds": 1.37,
+      "loop": false,
+      "files": [
+        "wav/magic/teleport.wav",
+        "ogg/magic/teleport.ogg",
+        "mp3/magic/teleport.mp3"
+      ]
+    },
+    {
+      "id": "potion",
+      "name": "Potion",
+      "group": "magic",
+      "seconds": 1.94,
+      "loop": false,
+      "files": [
+        "wav/magic/potion.wav",
+        "ogg/magic/potion.ogg",
+        "mp3/magic/potion.mp3"
+      ]
+    },
+    {
+      "id": "portal",
+      "name": "Portal",
+      "group": "magic",
+      "seconds": 3.53,
+      "loop": true,
+      "files": [
+        "wav/magic/portal.wav",
+        "ogg/magic/portal.ogg",
+        "mp3/magic/portal.mp3"
+      ]
+    },
+    {
+      "id": "poison",
+      "name": "Poison",
+      "group": "magic",
+      "seconds": 1.87,
+      "loop": false,
+      "files": [
+        "wav/magic/poison.wav",
+        "ogg/magic/poison.ogg",
+        "mp3/magic/poison.mp3"
+      ]
+    },
+    {
+      "id": "wind-spell",
+      "name": "Wind spell",
+      "group": "magic",
+      "seconds": 1.49,
+      "loop": false,
+      "files": [
+        "wav/magic/wind-spell.wav",
+        "ogg/magic/wind-spell.ogg",
+        "mp3/magic/wind-spell.mp3"
+      ]
+    },
+    {
+      "id": "earth-spell",
+      "name": "Earth spell",
+      "group": "magic",
+      "seconds": 1.52,
+      "loop": false,
+      "files": [
+        "wav/magic/earth-spell.wav",
+        "ogg/magic/earth-spell.ogg",
+        "mp3/magic/earth-spell.mp3"
+      ]
+    },
+    {
+      "id": "buff",
+      "name": "Buff",
+      "group": "magic",
+      "seconds": 1.49,
+      "loop": false,
+      "files": [
+        "wav/magic/buff.wav",
+        "ogg/magic/buff.ogg",
+        "mp3/magic/buff.mp3"
+      ]
+    },
+    {
+      "id": "debuff",
+      "name": "Debuff",
+      "group": "magic",
+      "seconds": 1.5,
+      "loop": false,
+      "files": [
+        "wav/magic/debuff.wav",
+        "ogg/magic/debuff.ogg",
+        "mp3/magic/debuff.mp3"
+      ]
+    },
+    {
+      "id": "curse",
+      "name": "Curse",
+      "group": "magic",
+      "seconds": 2.47,
+      "loop": false,
+      "files": [
+        "wav/magic/curse.wav",
+        "ogg/magic/curse.ogg",
+        "mp3/magic/curse.mp3"
+      ]
+    },
+    {
+      "id": "summon",
+      "name": "Summon",
+      "group": "magic",
+      "seconds": 1.93,
+      "loop": false,
+      "files": [
+        "wav/magic/summon.wav",
+        "ogg/magic/summon.ogg",
+        "mp3/magic/summon.mp3"
+      ]
+    },
+    {
+      "id": "magic-shield",
+      "name": "Magic shield",
+      "group": "magic",
+      "seconds": 1.86,
+      "loop": false,
+      "files": [
+        "wav/magic/magic-shield.wav",
+        "ogg/magic/magic-shield.ogg",
+        "mp3/magic/magic-shield.mp3"
+      ]
+    },
+    {
+      "id": "rain",
+      "name": "Rain",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/rain.wav",
+        "ogg/ambient/rain.ogg",
+        "mp3/ambient/rain.mp3"
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Wind",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/wind.wav",
+        "ogg/ambient/wind.ogg",
+        "mp3/ambient/wind.mp3"
+      ]
+    },
+    {
+      "id": "campfire",
+      "name": "Campfire",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/campfire.wav",
+        "ogg/ambient/campfire.ogg",
+        "mp3/ambient/campfire.mp3"
+      ]
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/forest.wav",
+        "ogg/ambient/forest.ogg",
+        "mp3/ambient/forest.mp3"
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Cave",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/cave.wav",
+        "ogg/ambient/cave.ogg",
+        "mp3/ambient/cave.mp3"
+      ]
+    },
+    {
+      "id": "ocean",
+      "name": "Ocean",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/ocean.wav",
+        "ogg/ambient/ocean.ogg",
+        "mp3/ambient/ocean.mp3"
+      ]
+    },
+    {
+      "id": "river",
+      "name": "River",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/river.wav",
+        "ogg/ambient/river.ogg",
+        "mp3/ambient/river.mp3"
+      ]
+    },
+    {
+      "id": "night",
+      "name": "Night",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/night.wav",
+        "ogg/ambient/night.ogg",
+        "mp3/ambient/night.mp3"
+      ]
+    },
+    {
+      "id": "desert-wind",
+      "name": "Desert wind",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/desert-wind.wav",
+        "ogg/ambient/desert-wind.ogg",
+        "mp3/ambient/desert-wind.mp3"
+      ]
+    },
+    {
+      "id": "city-night",
+      "name": "City at night",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/city-night.wav",
+        "ogg/ambient/city-night.ogg",
+        "mp3/ambient/city-night.mp3"
+      ]
+    },
+    {
+      "id": "dungeon",
+      "name": "Dungeon",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/dungeon.wav",
+        "ogg/ambient/dungeon.ogg",
+        "mp3/ambient/dungeon.mp3"
+      ]
+    },
+    {
+      "id": "rain-roof",
+      "name": "Rain on a roof",
+      "group": "ambient",
+      "seconds": 13.2,
+      "loop": true,
+      "files": [
+        "wav/ambient/rain-roof.wav",
+        "ogg/ambient/rain-roof.ogg",
+        "mp3/ambient/rain-roof.mp3"
+      ]
+    }
+  ]
+}

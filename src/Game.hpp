@@ -10,6 +10,7 @@ struct BlastTile { int row, col; float timer; };
 class Game {
 public:
     Game();
+    ~Game();
     void Init();
     void Run();
 
@@ -18,6 +19,14 @@ private:
     Player player;
     BombState bomb;
     std::vector<BlastTile> blasts;
+    Music bgm;
+    bool hasMusic;
+
+    Texture2D bombTex;
+    bool hasBombTex;
+    
+    Sound explosionSound;
+    bool hasExplosionSound;
 
     void Update(float dt);
     void DetonateBomb();

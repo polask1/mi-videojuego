@@ -1,0 +1,760 @@
+{
+  "name": "SpritePilot Platformer Tileset",
+  "license": "CC0-1.0",
+  "source": "https://spritepilot.com/free-game-assets",
+  "layout": "Each PNG is one row of square frames, left to right. The file name gives the frame size and count: explosion-32px_strip10.png is 10 frames of 32 × 32.",
+  "effects": [
+    {
+      "id": "grass-top-left",
+      "name": "Grass top-left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-top-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-top-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-top-left-preview.gif"
+    },
+    {
+      "id": "grass-top",
+      "name": "Grass top",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/grass-top-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-top-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-top-preview.gif"
+    },
+    {
+      "id": "grass-top-right",
+      "name": "Grass top-right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-top-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-top-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-top-right-preview.gif"
+    },
+    {
+      "id": "grass-left",
+      "name": "Grass left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "y",
+      "sheets": [
+        {
+          "file": "16px/grass-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-left-preview.gif"
+    },
+    {
+      "id": "grass-center",
+      "name": "Grass center",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "xy",
+      "sheets": [
+        {
+          "file": "16px/grass-center-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-center-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-center-preview.gif"
+    },
+    {
+      "id": "grass-right",
+      "name": "Grass right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "y",
+      "sheets": [
+        {
+          "file": "16px/grass-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-right-preview.gif"
+    },
+    {
+      "id": "grass-bottom-left",
+      "name": "Grass bottom-left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-bottom-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-bottom-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-bottom-left-preview.gif"
+    },
+    {
+      "id": "grass-bottom",
+      "name": "Grass bottom",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/grass-bottom-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-bottom-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-bottom-preview.gif"
+    },
+    {
+      "id": "grass-bottom-right",
+      "name": "Grass bottom-right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-bottom-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-bottom-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-bottom-right-preview.gif"
+    },
+    {
+      "id": "grass-inner-tl",
+      "name": "Grass inner-tl",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-inner-tl-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-inner-tl-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-inner-tl-preview.gif"
+    },
+    {
+      "id": "grass-inner-tr",
+      "name": "Grass inner-tr",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-inner-tr-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-inner-tr-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-inner-tr-preview.gif"
+    },
+    {
+      "id": "grass-inner-bl",
+      "name": "Grass inner-bl",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-inner-bl-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-inner-bl-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-inner-bl-preview.gif"
+    },
+    {
+      "id": "grass-inner-br",
+      "name": "Grass inner-br",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/grass-inner-br-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/grass-inner-br-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/grass-inner-br-preview.gif"
+    },
+    {
+      "id": "brick-top-left",
+      "name": "Brick top-left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-top-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-top-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-top-left-preview.gif"
+    },
+    {
+      "id": "brick-top",
+      "name": "Brick top",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/brick-top-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-top-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-top-preview.gif"
+    },
+    {
+      "id": "brick-top-right",
+      "name": "Brick top-right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-top-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-top-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-top-right-preview.gif"
+    },
+    {
+      "id": "brick-left",
+      "name": "Brick left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "y",
+      "sheets": [
+        {
+          "file": "16px/brick-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-left-preview.gif"
+    },
+    {
+      "id": "brick-center",
+      "name": "Brick center",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "xy",
+      "sheets": [
+        {
+          "file": "16px/brick-center-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-center-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-center-preview.gif"
+    },
+    {
+      "id": "brick-right",
+      "name": "Brick right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "y",
+      "sheets": [
+        {
+          "file": "16px/brick-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-right-preview.gif"
+    },
+    {
+      "id": "brick-bottom-left",
+      "name": "Brick bottom-left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-bottom-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-bottom-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-bottom-left-preview.gif"
+    },
+    {
+      "id": "brick-bottom",
+      "name": "Brick bottom",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/brick-bottom-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-bottom-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-bottom-preview.gif"
+    },
+    {
+      "id": "brick-bottom-right",
+      "name": "Brick bottom-right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-bottom-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-bottom-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-bottom-right-preview.gif"
+    },
+    {
+      "id": "brick-inner-tl",
+      "name": "Brick inner-tl",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-inner-tl-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-inner-tl-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-inner-tl-preview.gif"
+    },
+    {
+      "id": "brick-inner-tr",
+      "name": "Brick inner-tr",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-inner-tr-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-inner-tr-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-inner-tr-preview.gif"
+    },
+    {
+      "id": "brick-inner-bl",
+      "name": "Brick inner-bl",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-inner-bl-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-inner-bl-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-inner-bl-preview.gif"
+    },
+    {
+      "id": "brick-inner-br",
+      "name": "Brick inner-br",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/brick-inner-br-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/brick-inner-br-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/brick-inner-br-preview.gif"
+    },
+    {
+      "id": "platform-left",
+      "name": "Platform left",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/platform-left-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/platform-left-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/platform-left-preview.gif"
+    },
+    {
+      "id": "platform-middle",
+      "name": "Platform middle",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/platform-middle-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/platform-middle-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/platform-middle-preview.gif"
+    },
+    {
+      "id": "platform-right",
+      "name": "Platform right",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/platform-right-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/platform-right-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/platform-right-preview.gif"
+    },
+    {
+      "id": "ladder",
+      "name": "Wooden ladder",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "y",
+      "sheets": [
+        {
+          "file": "16px/ladder-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/ladder-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/ladder-preview.gif"
+    },
+    {
+      "id": "crate",
+      "name": "Wooden crate",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/crate-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/crate-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/crate-preview.gif"
+    },
+    {
+      "id": "sign",
+      "name": "Arrow sign",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "sheets": [
+        {
+          "file": "16px/sign-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/sign-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/sign-preview.gif"
+    },
+    {
+      "id": "water-surface",
+      "name": "Water surface",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/water-surface-16px_strip8.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/water-surface-32px_strip8.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/water-surface-preview.gif"
+    },
+    {
+      "id": "water-deep",
+      "name": "Water deep fill",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "xy",
+      "sheets": [
+        {
+          "file": "16px/water-deep-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/water-deep-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/water-deep-preview.gif"
+    },
+    {
+      "id": "lava-surface",
+      "name": "Lava surface",
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "tile": true,
+      "tileAxes": "x",
+      "sheets": [
+        {
+          "file": "16px/lava-surface-16px_strip8.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/lava-surface-32px_strip8.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/lava-surface-preview.gif"
+    },
+    {
+      "id": "lava-deep",
+      "name": "Lava deep fill",
+      "frames": 1,
+      "fps": 4,
+      "loop": false,
+      "tile": true,
+      "tileAxes": "xy",
+      "sheets": [
+        {
+          "file": "16px/lava-deep-16px_strip1.png",
+          "frameWidth": 16,
+          "frameHeight": 16
+        },
+        {
+          "file": "32px/lava-deep-32px_strip1.png",
+          "frameWidth": 32,
+          "frameHeight": 32
+        }
+      ],
+      "preview": "previews/lava-deep-preview.gif"
+    }
+  ]
+}
