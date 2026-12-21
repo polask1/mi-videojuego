@@ -1,2 +1,6 @@
 ﻿#include "Game.hpp"
-int main() { Game game; game.Run(); return 0; }
+int main() {
+Juego juego;
+juego.Ejecutar();
+return 0;
+}

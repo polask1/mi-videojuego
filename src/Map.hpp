@@ -2,43 +2,40 @@
 #include "raylib.h"
 #include <vector>
 
-enum class TileType {
-    EMPTY = 0,
-    SOLID_WALL = 1,
-    ICE_BLOCK = 2,
-    ICE_POWER = 3
+enum class TipoCasilla {
+    VACIA = 0,
+    PARED_SOLIDA = 1,
+    BLOQUE_HIELO = 2,
+    HIELO_CON_MEJORA = 3
 };
-
-enum class PowerKind {
-    NONE = 0,
-    SPEED = 1,
-    RANGE = 2
+enum class TipoMejora {
+    NINGUNA = 0,
+    VELOCIDAD = 1,
+    ALCANCE = 2
 };
-
-struct PowerDrop {
-    int row;
-    int col;
-    PowerKind kind;
-    bool collected;
+struct MejoraDisponible {
+    int fila;
+    int columna;
+    TipoMejora tipo;
+    bool recogida;
 };
-
-class Map {
+class Mapa {
 public:
-    static const int ROWS = 11;
-    static const int COLS = 15;
-    static const int TILE_SIZE = 48;
+    static const int FILAS = 11;
+    static const int COLUMNAS = 15;
+    static const int TAMANO_CASILLA = 48;
 
-    Map();
+    Mapa();
 
-    void Reset();
-    bool IsWalkable(int row, int col) const;
-    bool IsSolidWall(int row, int col) const;
-    bool BreakTile(int row, int col);
-    PowerKind CollectPowerAt(int row, int col);
-    void Draw() const;
+    void Reiniciar();
+    bool EsTransitable(int fila, int columna) const;
+    bool EsParedSolida(int fila, int columna) const;
+    bool RomperCasilla(int fila, int columna);
+    TipoMejora RecogerMejoraEn(int fila, int columna);
+    void Dibujar() const;
 
 private:
-    int grid[ROWS][COLS];
-    std::vector<PowerDrop> powerDrops;
-    int powerToggle;
+    int cuadricula[FILAS][COLUMNAS];
+    std::vector<MejoraDisponible> mejorasDisponibles;
+    int alternadorMejora;
 };

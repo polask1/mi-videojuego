@@ -1,11 +1,11 @@
 ﻿#include "Map.hpp"
 
-Map::Map() : powerToggle(0) {
-    Reset();
+Mapa::Mapa() : alternadorMejora(0) {
+    Reiniciar();
 }
 
-void Map::Reset() {
-    int initial[ROWS][COLS] = {
+void Mapa::Reiniciar() {
+    int mapaInicial[FILAS][COLUMNAS] = {
         {1,1,1,1,1,1,1,1,1,1,1,1,1,1,1},
         {1,0,0,2,3,2,0,0,0,2,3,2,0,0,1},
         {1,0,1,2,1,2,1,0,1,2,1,2,1,0,1},
@@ -19,85 +19,85 @@ void Map::Reset() {
         {1,1,1,1,1,1,1,1,1,1,1,1,1,1,1}
     };
 
-    for (int r = 0; r < ROWS; r++) {
-        for (int c = 0; c < COLS; c++) {
-            grid[r][c] = initial[r][c];
+    for (int fila = 0; fila < FILAS; fila++) {
+        for (int columna = 0; columna < COLUMNAS; columna++) {
+            cuadricula[fila][columna] = mapaInicial[fila][columna];
         }
     }
 
-    powerDrops.clear();
-    powerToggle = 0;
+    mejorasDisponibles.clear();
+    alternadorMejora = 0;
 }
 
-bool Map::IsWalkable(int row, int col) const {
-    if (row < 0 || row >= ROWS || col < 0 || col >= COLS) return false;
-    return grid[row][col] == static_cast<int>(TileType::EMPTY);
+bool Mapa::EsTransitable(int fila, int columna) const {
+    if (fila < 0 || fila >= FILAS || columna < 0 || columna >= COLUMNAS) return false;
+    return cuadricula[fila][columna] == static_cast<int>(TipoCasilla::VACIA);
 }
 
-bool Map::IsSolidWall(int row, int col) const {
-    if (row < 0 || row >= ROWS || col < 0 || col >= COLS) return true;
-    return grid[row][col] == static_cast<int>(TileType::SOLID_WALL);
+bool Mapa::EsParedSolida(int fila, int columna) const {
+    if (fila < 0 || fila >= FILAS || columna < 0 || columna >= COLUMNAS) return true;
+    return cuadricula[fila][columna] == static_cast<int>(TipoCasilla::PARED_SOLIDA);
 }
 
-bool Map::BreakTile(int row, int col) {
-    if (row < 0 || row >= ROWS || col < 0 || col >= COLS) return false;
+bool Mapa::RomperCasilla(int fila, int columna) {
+    if (fila < 0 || fila >= FILAS || columna < 0 || columna >= COLUMNAS) return false;
 
-    int val = grid[row][col];
-    if (val == static_cast<int>(TileType::ICE_BLOCK)) {
-        grid[row][col] = static_cast<int>(TileType::EMPTY);
+    int valorCasilla = cuadricula[fila][columna];
+    if (valorCasilla == static_cast<int>(TipoCasilla::BLOQUE_HIELO)) {
+        cuadricula[fila][columna] = static_cast<int>(TipoCasilla::VACIA);
         return true;
     }
 
-    if (val == static_cast<int>(TileType::ICE_POWER)) {
-        grid[row][col] = static_cast<int>(TileType::EMPTY);
-        PowerKind kind = (powerToggle % 2 == 0) ? PowerKind::SPEED : PowerKind::RANGE;
-        powerToggle++;
-        powerDrops.push_back({row, col, kind, false});
+    if (valorCasilla == static_cast<int>(TipoCasilla::HIELO_CON_MEJORA)) {
+        cuadricula[fila][columna] = static_cast<int>(TipoCasilla::VACIA);
+        TipoMejora tipo = (alternadorMejora % 2 == 0) ? TipoMejora::VELOCIDAD : TipoMejora::ALCANCE;
+        alternadorMejora++;
+        mejorasDisponibles.push_back({fila, columna, tipo, false});
         return true;
     }
 
     return false;
 }
 
-PowerKind Map::CollectPowerAt(int row, int col) {
-    for (auto& drop : powerDrops) {
-        if (!drop.collected && drop.row == row && drop.col == col) {
-            drop.collected = true;
-            return drop.kind;
+TipoMejora Mapa::RecogerMejoraEn(int fila, int columna) {
+    for (auto& mejora : mejorasDisponibles) {
+        if (!mejora.recogida && mejora.fila == fila && mejora.columna == columna) {
+            mejora.recogida = true;
+            return mejora.tipo;
         }
     }
-    return PowerKind::NONE;
+    return TipoMejora::NINGUNA;
 }
 
-void Map::Draw() const {
-    for (int r = 0; r < ROWS; r++) {
-        for (int c = 0; c < COLS; c++) {
-            int x = c * TILE_SIZE;
-            int y = r * TILE_SIZE;
+void Mapa::Dibujar() const {
+    for (int fila = 0; fila < FILAS; fila++) {
+        for (int columna = 0; columna < COLUMNAS; columna++) {
+            int x = columna * TAMANO_CASILLA;
+            int y = fila * TAMANO_CASILLA;
 
-            if (grid[r][c] == static_cast<int>(TileType::SOLID_WALL)) {
-                DrawRectangle(x, y, TILE_SIZE, TILE_SIZE, DARKBROWN);
-                DrawRectangleLines(x, y, TILE_SIZE, TILE_SIZE, BLACK);
-            } else if (grid[r][c] == static_cast<int>(TileType::ICE_BLOCK)) {
-                DrawRectangle(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, SKYBLUE);
-                DrawRectangleLines(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, BLUE);
-            } else if (grid[r][c] == static_cast<int>(TileType::ICE_POWER)) {
-                DrawRectangle(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, SKYBLUE);
-                DrawRectangleLines(x + 2, y + 2, TILE_SIZE - 4, TILE_SIZE - 4, BLUE);
-                DrawCircle(x + TILE_SIZE / 2, y + TILE_SIZE / 2, 5, GOLD);
+            if (cuadricula[fila][columna] == static_cast<int>(TipoCasilla::PARED_SOLIDA)) {
+                DrawRectangle(x, y, TAMANO_CASILLA, TAMANO_CASILLA, DARKBROWN);
+                DrawRectangleLines(x, y, TAMANO_CASILLA, TAMANO_CASILLA, BLACK);
+            } else if (cuadricula[fila][columna] == static_cast<int>(TipoCasilla::BLOQUE_HIELO)) {
+                DrawRectangle(x + 2, y + 2, TAMANO_CASILLA - 4, TAMANO_CASILLA - 4, SKYBLUE);
+                DrawRectangleLines(x + 2, y + 2, TAMANO_CASILLA - 4, TAMANO_CASILLA - 4, BLUE);
+            } else if (cuadricula[fila][columna] == static_cast<int>(TipoCasilla::HIELO_CON_MEJORA)) {
+                DrawRectangle(x + 2, y + 2, TAMANO_CASILLA - 4, TAMANO_CASILLA - 4, SKYBLUE);
+                DrawRectangleLines(x + 2, y + 2, TAMANO_CASILLA - 4, TAMANO_CASILLA - 4, BLUE);
+                DrawCircle(x + TAMANO_CASILLA / 2, y + TAMANO_CASILLA / 2, 5, GOLD);
             } else {
-                DrawRectangleLines(x, y, TILE_SIZE, TILE_SIZE, LIGHTGRAY);
+                DrawRectangleLines(x, y, TAMANO_CASILLA, TAMANO_CASILLA, LIGHTGRAY);
             }
         }
     }
 
-    for (const auto& drop : powerDrops) {
-        if (!drop.collected) {
-            int cx = drop.col * TILE_SIZE + TILE_SIZE / 2;
-            int cy = drop.row * TILE_SIZE + TILE_SIZE / 2;
-            Color col = (drop.kind == PowerKind::SPEED) ? LIME : ORANGE;
-            DrawCircle(cx, cy, 12, col);
-            DrawCircleLines(cx, cy, 12, BLACK);
+    for (const auto& mejora : mejorasDisponibles) {
+        if (!mejora.recogida) {
+            int centroX = mejora.columna * TAMANO_CASILLA + TAMANO_CASILLA / 2;
+            int centroY = mejora.fila * TAMANO_CASILLA + TAMANO_CASILLA / 2;
+            Color colorMejora = (mejora.tipo == TipoMejora::VELOCIDAD) ? LIME : ORANGE;
+            DrawCircle(centroX, centroY, 12, colorMejora);
+            DrawCircleLines(centroX, centroY, 12, BLACK);
         }
     }
 }

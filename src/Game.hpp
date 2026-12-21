@@ -4,31 +4,31 @@
 #include "Player.hpp"
 #include <vector>
 
-struct BombState { int row, col; float timer; int range; bool active; };
-struct BlastTile { int row, col; float timer; };
+struct EstadoBomba { int fila, columna; float temporizador; int alcance; bool activa; };
+struct CasillaExplosion { int fila, columna; float temporizador; };
 
-class Game {
+class Juego {
 public:
-    Game();
-    ~Game();
-    void Init();
-    void Run();
+    Juego();
+    ~Juego();
+    void Inicializar();
+    void Ejecutar();
 
 private:
-    Map map;
-    Player player;
-    BombState bomb;
-    std::vector<BlastTile> blasts;
-    Music bgm;
-    bool hasMusic;
+    Mapa mapa;
+    Jugador jugador;
+    EstadoBomba bomba;
+    std::vector<CasillaExplosion> explosiones;
+    Music musicaFondo;
+    bool hayMusica;
 
-    Texture2D bombTex;
-    bool hasBombTex;
+    Texture2D texturaBomba;
+    bool hayTexturaBomba;
     
-    Sound explosionSound;
-    bool hasExplosionSound;
+    Sound sonidoExplosion;
+    bool haySonidoExplosion;
 
-    void Update(float dt);
-    void DetonateBomb();
-    void Draw();
+    void Actualizar(float tiempoTranscurrido);
+    void DetonarBomba();
+    void Dibujar();
 };

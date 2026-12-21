@@ -2,23 +2,23 @@
 #include "raylib.h"
 #include "Map.hpp"
 
-enum class FacingDir { LEFT, RIGHT, UP, DOWN };
+enum class Direccion { IZQUIERDA, DERECHA, ARRIBA, ABAJO };
 
-class Player {
+class Jugador {
 public:
-    int row, col, speedLevel, blastRange;
-    FacingDir facing;
-    bool facingRight;
+    int fila, columna, nivelVelocidad, alcanceExplosion;
+    Direccion direccion;
+    bool miraDerecha;
 
-    Player(int r, int c);
-    ~Player();
-    void LoadSprite(const char* path);
-    void Update(float dt, const Map& map, bool bombBlock);
-    void ApplyPower(PowerKind kind);
-    void Draw(int tileSize) const;
+    Jugador(int fila, int columna);
+    ~Jugador();
+    void CargarTextura(const char* ruta);
+    void Actualizar(float tiempoTranscurrido, const Mapa& mapa, bool bloqueaBomba);
+    void AplicarMejora(TipoMejora tipo);
+    void Dibujar(int tamanoCasilla) const;
 
 private:
-    Texture2D sprite;
-    bool hasSprite;
-    float moveCooldown;
+    Texture2D texturaPersonaje;
+    bool hayTextura;
+    float esperaMovimiento;
 };
